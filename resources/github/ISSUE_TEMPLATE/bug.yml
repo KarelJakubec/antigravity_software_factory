@@ -1,0 +1,34 @@
+name: "Bug Report"
+description: "Report a defect for the fast-lane regression-test + fix pipeline."
+title: "[Bug]: "
+labels: ["type:bug", "factory:ready"]
+body:
+  - type: textarea
+    id: symptom
+    attributes:
+      label: "Observed Behavior"
+      description: "What actually happened? Include exact error messages, logs, or stack traces."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected Behavior"
+      description: "What should have happened instead?"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "Steps to Reproduce"
+      description: "Minimal steps, command, or input payload that triggers the defect."
+      placeholder: "1. Run ...\n2. Pass input ...\n3. Observe error ..."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Environment / Commit / Version (Optional)"
+      placeholder: "main @ abc1234, Linux, Node 22 / Python 3.12"
+    validations:
+      required: false

@@ -1,0 +1,37 @@
+name: "Feature Request"
+description: "Propose a new capability or architectural change for the EGM + Software Factory pipeline."
+title: "[Feature]: "
+labels: ["type:feature", "factory:triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem / Motivation"
+      description: "What user or system problem does this solve? Why now?"
+      placeholder: "When X happens, users currently have to Y..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Desired Outcome"
+      description: "High-level description of what the feature should do."
+      placeholder: "Allow users to..."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: "Acceptance Criteria"
+      description: "Concrete conditions that must hold true for this feature to be considered done."
+      placeholder: "- [ ] Given ..., when ..., then ...\n- [ ] Verification tests cover ..."
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: "Constraints & Non-Goals (Optional)"
+      description: "Anything explicitly out of scope, performance/cost bounds, or protected components."
+      placeholder: "Out of scope: ..."
+    validations:
+      required: false
