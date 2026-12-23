@@ -12,13 +12,19 @@ description: >-
 
 Resolves bugs without the ceremony of a full 5-stage EGM design doc while maintaining strict engineering discipline: **reproduce with a failing test first, fix minimally, verify all `AGENTS.md` gates, and pass a zero-context Code Goldfish diff audit**.
 
+## Context Isolation Rule (Check First)
+
+If `factory-bugfix` is triggered **at the end of a multi-turn brainstorming or `factory-issue` intake chat**, delegate execution of Steps 1–6 to a fresh `self` subagent via `invoke_subagent` (`TypeName: "self"`, `Role: "Factory Isolated Bugfixer"`), passing *only* the repository path and GitHub Issue `#N` (or verbatim defect report) so troubleshooting starts with a clean context window. If already in a fresh conversation (or running inside that delegated subagent), proceed directly with Step 1.
+
+---
+
 ## Workflow
 
 ### Step 1: Defect Intake & Architectural Guardrail
 
 1. **Load Bug Details**:
    - If given a GitHub Issue `#N`, run `gh issue view <N> --json number,title,body,labels,url`.
-   - If given a raw error/symptom without an issue number and `gh` is authenticated, ask whether to create a tracking issue via `gh issue create --label "type:bug,factory:in-progress"` or proceed directly on a local `fix/` branch.
+   - If given a raw error/symptom without an issue number and `gh` is authenticated, offer `factory-issue` / `gh issue create --label "type:bug,factory:in-progress"` or proceed directly on a local `fix/` branch per user preference.
 2. **Load Project Calibration**:
    - Read `AGENTS.md` to identify test commands, architecture boundaries, and protected paths.
 3. **Scope Check**:

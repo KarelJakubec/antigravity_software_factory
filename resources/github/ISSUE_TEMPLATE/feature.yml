@@ -1,5 +1,5 @@
 name: "Feature Request"
-description: "Propose a new capability or architectural change for the EGM + Software Factory pipeline."
+description: "Propose a new capability or architectural change for the Software Factory pipeline."
 title: "[Feature]: "
 labels: ["type:feature", "factory:triage"]
 body:
@@ -27,6 +27,14 @@ body:
       placeholder: "- [ ] Given ..., when ..., then ...\n- [ ] Verification tests cover ..."
     validations:
       required: true
+  - type: textarea
+    id: target_scope
+    attributes:
+      label: "Target Scope & File Boundary (Required for Direct Ready-to-Build)"
+      description: "Files/directories allowed to change and existing helpers to reuse. Leave blank if routing through full EGM spec drafting."
+      placeholder: "- Allowed paths: src/webhooks/..., tests/webhooks/...\n- Reuse: src/lib/retry.ts"
+    validations:
+      required: false
   - type: textarea
     id: constraints
     attributes:

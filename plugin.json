@@ -1,8 +1,8 @@
 {
   "name": "antigravity-software-factory",
   "displayName": "Antigravity Software Factory",
-  "description": "Spec-driven multi-project software factory pairing GitHub Issues and the Elephant-Goldfish Model (EGM) with isolated Git worktrees, project verification gates, and zero-context Code Goldfish diff reviews.",
-  "version": "0.1.0",
+  "description": "Spec-driven multi-project software factory for Google Antigravity: conversational grill-me GitHub Issue authoring, Elephant-Goldfish Model (EGM) design reviews, isolated Git worktree builds, project verification gates, and zero-context Code Goldfish diff audits.",
+  "version": "0.2.0",
   "author": {
     "name": "Karel Jakubec",
     "url": "https://github.com/KarelJakubec"
@@ -11,8 +11,8 @@
   "repository": "https://github.com/KarelJakubec/antigravity_software_factory",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
+    "Help me clarify and create a GitHub issue for a new feature",
     "Onboard this repository as a Software Factory instance",
-    "Prepare an EGM specification from GitHub issue #1",
-    "Build the approved design doc and run a Code Goldfish audit"
+    "Build GitHub issue #1 and run a Code Goldfish audit"
   ]
 }

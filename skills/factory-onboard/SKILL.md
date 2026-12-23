@@ -52,9 +52,10 @@ Calibrates a repository as a self-contained Software Factory instance while pres
 If `gh` is installed, authenticated, and the repository has a GitHub remote, create or update the standard factory labels idempotently:
 
 ```bash
-gh label create "type:feature" --color "1D76DB" --description "New capability routed through EGM spec workflow" --force
+gh label create "type:feature" --color "1D76DB" --description "New capability routed through EGM or direct ready-to-build workflow" --force
 gh label create "type:bug" --color "D73A4A" --description "Defect routed through fast-lane regression-test + fix workflow" --force
-gh label create "factory:triage" --color "EDEDED" --description "Newly logged item awaiting scoping" --force
+gh label create "factory:triage" --color "EDEDED" --description "Newly logged item awaiting conversational scoping" --force
+gh label create "factory:ready" --color "BFD4F2" --description "Clarified bug report ready for factory-bugfix" --force
 gh label create "factory:in-design" --color "5319E7" --description "Active EGM specification drafting and Goldfish review" --force
 gh label create "factory:ready-to-build" --color "0E8A16" --description "Approved design spec committed; ready for factory-build" --force
 gh label create "factory:in-progress" --color "FBCA04" --description "Active implementation in branch or git worktree" --force
